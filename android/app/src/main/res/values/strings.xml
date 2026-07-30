@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Stress Buster Reels</string>
+    <string name="title_activity_main">Stress Buster Reels</string>
+    <string name="package_name">com.stressbuster.reels</string>
+    <string name="custom_url_scheme">com.stressbuster.reels</string>
+</resources>

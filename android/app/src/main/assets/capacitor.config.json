@@ -1,0 +1,8 @@
+{
+	"appId": "com.stressbuster.reels",
+	"appName": "Stress Buster Reels",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Stress Buster Reels",
+  "description": "Premium Tamil video status & reels experience with Stress Buster theme, owner upload system, and Netflix style dark aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
